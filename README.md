@@ -42,6 +42,7 @@ Siguiendo la metodología de `ventilacion-mecanica-lab`, el repositorio incluye 
 - [`docs/05_notion_y_ecosistema_spen.md`](docs/05_notion_y_ecosistema_spen.md) — Motor de bloques real (`TipTap`) + tinta vectorial S Pen (`perfect-freehand` + capas sobre PDF).
 - [`docs/06_matriz_simuladores_y_3d.md`](docs/06_matriz_simuladores_y_3d.md) — Integración de `ventilacion-mecanica-lab` y `ecocardio-studio` + Toronto PIE + Harvi PV-Loops + Z-Anatomy `.glb`.
 - [`docs/07_esquema_datos_y_roadmap_app.md`](docs/07_esquema_datos_y_roadmap_app.md) — Esquema de datos portable v2 y procesos Web → PWA Offline → Nube Selectiva → App Android (Capacitor).
+- [`docs/08_auditoria_en_vivo_navegador.md`](docs/08_auditoria_en_vivo_navegador.md) — Auditoría empírica en vivo en navegador (medidas exactas, tokens CSS, tipografías e interacciones probadas en las 5 webs).
 - [`data/plataformas_catalogo.json`](data/plataformas_catalogo.json) — Catálogo estructurado en JSON.
 
 ## Desarrollo Local
