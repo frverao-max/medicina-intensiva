@@ -1,0 +1,142 @@
+{
+  "version": "1.0",
+  "project": "medicina-intensiva",
+  "updatedAt": "2026-12-16",
+  "knowledgePlatforms": [
+    {
+      "id": "emrap_corependium",
+      "name": "EM:RAP + CorePendium",
+      "url": "https://www.emrap.org/",
+      "category": "Conocimiento clínico + Audio continuo",
+      "keyPatterns": [
+        "Reproductor de audio global persistente sin cortes entre páginas",
+        "Búsqueda intra-capítulo con scroll automático y resaltado en sidebar",
+        "Calculadoras clínicas embebidas dentro de cada capítulo",
+        "Arquitectura 100% offline-first",
+        "Micro-perlas rápidas (Daily Dose)"
+      ],
+      "mappedToV2": [
+        "GlobalAudioBar con timestamps clicables para Clases y Pasadas",
+        "ContextualCalculatorDrawer vinculado a patologías",
+        "PWA offline-first con Service Worker + IndexedDB"
+      ]
+    },
+    {
+      "id": "emcrit_ibcc",
+      "name": "EMCrit + Internet Book of Critical Care (IBCC)",
+      "url": "https://emcrit.org/ibcc/toc/",
+      "category": "Libro vivo de Medicina Intensiva",
+      "keyPatterns": [
+        "Tarjeta Rapid Reference de 30 segundos al inicio de cada capítulo",
+        "TOC interno claro orientado a acción en cama del paciente",
+        "Sección obligatoria de Pitfalls (trampas clínicas frecuentes)",
+        "Podcast dedicado acoplado al capítulo",
+        "Exportación a PDF personalizado"
+      ],
+      "mappedToV2": [
+        "Switch Modo Rapid Reference (30s) vs Tratado Completo",
+        "Bloque estructural Pitfalls / Trampas UCI",
+        "Exportación editorial limpia a PDF"
+      ]
+    },
+    {
+      "id": "uptodate",
+      "name": "UpToDate",
+      "url": "https://www.uptodate.com/contents/whats-new-in-emergency-medicine",
+      "category": "CDSS basado en evidencia",
+      "keyPatterns": [
+        "Layout editorial sobrio sin ruido visual",
+        "Topic Outline flotante sincronizado con scroll",
+        "Pestaña Graphics agrupando todas las tablas, algoritmos y figuras",
+        "Summary & Recommendations con grados de evidencia (1A, 1B, 2C)",
+        "Feed Practice Changing UpDates / What's New"
+      ],
+      "mappedToV2": [
+        "Inspector derecho plegable con Topic Outline + Galería de Gráficos",
+        "Badges de evidencia graduada (1A / 1B / 2B / 2C / Local)",
+        "Feed global 'Cambios de Práctica' alimentado desde Jueves JOURNAL"
+      ]
+    },
+    {
+      "id": "clinicalkey",
+      "name": "ClinicalKey (Elsevier)",
+      "url": "https://www.clinicalkey.com/",
+      "category": "Biblioteca clínica unificada y docencia",
+      "keyPatterns": [
+        "Clinical Overviews (Key Points + Alarms & Symptoms)",
+        "Búsqueda unificada con facetas por tipo de recurso",
+        "Presentation Maker para enviar imágenes/tablas a diapositivas",
+        "Integración con Anatomía 3D (Complete Anatomy)"
+      ],
+      "mappedToV2": [
+        "Búsqueda global facetada (Capítulo / Clase / Pasada / Journal / Adjunto / S Pen)",
+        "Bandeja 'Armar Clase / Presentación' para exportar a diapositivas",
+        "Anatomía 3D real glTF integrada a capítulos"
+      ]
+    },
+    {
+      "id": "notion_spen",
+      "name": "Notion + Samsung Notes / OneNote (S Pen)",
+      "url": "https://www.notion.so/",
+      "category": "Workspace personal + Tinta vectorial",
+      "keyPatterns": [
+        "Editor estructurado por bloques arrastrables (AST JSON)",
+        "Propiedades tipadas y vínculos bidireccionales (@menciones / backlinks)",
+        "Tinta vectorial sensible a presión y velocidad con Palm Rejection",
+        "Anotación por capas sobre PDFs e imágenes"
+      ],
+      "mappedToV2": [
+        "Migración a TipTap / ProseMirror",
+        "Motor vectorial perfect-freehand con Palm Rejection y botón borrador S Pen",
+        "Capas de anotación S Pen sobre PDFs y diagramas"
+      ]
+    }
+  ],
+  "simulatorsAnd3DBenchmark": [
+    {
+      "id": "ventilacion_mecanica_lab",
+      "name": "Ventilación Mecánica Lab (Propio)",
+      "url": "https://frverao-max.github.io/ventilacion-mecanica-lab/",
+      "submodules": [
+        "Simulador General v2.0 (6 modos, 200 Hz)",
+        "APRV Paso a Paso (4 niveles visuales)",
+        "Simulador APRV / TCAV v2.0",
+        "Simulador PB-980 Beca"
+      ],
+      "integrationStrategy": "Embebido nativo y enlaces bidireccionales desde capítulos de Respiratorio y Fisiología"
+    },
+    {
+      "id": "ecocardio_studio_toronto_pie",
+      "name": "Ecocardio Studio (Propio) + Toronto PIE Virtual TTE/TEE",
+      "url": "https://pie.med.utoronto.ca/tte/index.htm",
+      "keyPatterns": [
+        "Corazón 3D sincronizado con plano ecográfico 2D y transductor",
+        "Caja torácica removible y cuña de corte 3D",
+        "Comparación lado a lado Normal vs Patológico"
+      ],
+      "integrationStrategy": "Evolucionar módulo Ecocorazón/POCUS con vista dual 3D + plano 2D + cálculos Doppler"
+    },
+    {
+      "id": "harvi_pv_loops",
+      "name": "Harvi Hemodynamic Simulator (PV Loops)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11993258/",
+      "keyPatterns": [
+        "Loops Presión-Volumen (ESPVR, EDPVR, Ea/Ees)",
+        "Volumen sanguíneo estresado (SBV) y curvas de Guyton",
+        "Efecto de DVA, fluidos y soporte mecánico (BIAC, Impella, ECMO-VA)"
+      ],
+      "integrationStrategy": "Agregar gráficos live de Loop P-V y curvas de retorno venoso de Guyton al simulador hemodinámico"
+    },
+    {
+      "id": "z_anatomy_gltf",
+      "name": "Z-Anatomy / BodyParts3D (Open Source CC-BY-SA)",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+      "keyPatterns": [
+        "Mallas anatómicas reales por capas exportadas a .glb (glTF binario)",
+        "Metadatos anatómicos en userData para raycasting táctil/S Pen",
+        "Modo exploración por capas y Quiz anatómico"
+      ],
+      "integrationStrategy": "Cargar modelos .glb decimated (<5 MB) con GLTFLoader + MeshoptDecoder en Three.js"
+    }
+  ]
+}
